@@ -1,7 +1,7 @@
 +++
 title = "Who Owns the Interface?"
 date = 2026-12-28
-draft = true
+draft = false
 +++
 
 *These are my personal thoughts, shaped by the codebases I've worked on. They aren't hard rules, and your context may well lead you to a different answer.*
