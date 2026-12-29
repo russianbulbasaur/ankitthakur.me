@@ -2,6 +2,7 @@
 title = "Who Owns the Interface?"
 date = 2026-12-28
 draft = false
+images = ["/images/who-owns-the-interface.webp"]
 +++
 
 <img src="/images/who-owns-the-interface.webp" alt="Cartoon: a manager points at a UserRepository interface on a blackboard and asks, &quot;Who owns this interface?&quot; The service team replies, &quot;We do, sir. We just have to import it from Postgres.&quot; An elephant peeks in through the door." class="post-image-left">
