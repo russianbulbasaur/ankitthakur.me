@@ -84,3 +84,25 @@ body.colorscheme-light .centered .latest h2.latest-heading { color: #222; }
     z-index: 60;
   }
 }
+
+/* Image at the left of a post, with the text starting beside it */
+.post-image-left {
+  float: left;
+  width: 350px;
+  max-width: 50%;
+  margin: 0.5rem 2.5rem 1.5rem 0;
+}
+
+/* Keep code blocks full width, below the image */
+.post-image-left ~ .highlight {
+  clear: both;
+}
+
+@media (max-width: 768px) {
+  .post-image-left {
+    float: none;
+    display: block;
+    max-width: 100%;
+    margin: 0 auto 2rem;
+  }
+}

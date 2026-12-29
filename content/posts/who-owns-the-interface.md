@@ -4,6 +4,8 @@ date = 2026-12-28
 draft = false
 +++
 
+<img src="/images/who-owns-the-interface.webp" alt="Cartoon: a manager points at a UserRepository interface on a blackboard and asks, &quot;Who owns this interface?&quot; The service team replies, &quot;We do, sir. We just have to import it from Postgres.&quot; An elephant peeks in through the door." class="post-image-left">
+
 *These are my personal thoughts, shaped by the codebases I've worked on. They aren't hard rules, and your context may well lead you to a different answer.*
 
 Last Sunday, I was going through the codebase of a service. Let's call it **"purplebox"**.
